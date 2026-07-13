@@ -2,6 +2,7 @@ package com.fitnessapp.fitness_app.controller;
 
 import java.util.List;
 
+import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -36,5 +37,9 @@ public class ExerciseController {
     public Exercise createExercise(@RequestBody Exercise exercise) {
         return exerciseService.saveExercise(exercise);
     }
-
+    
+    @DeleteMapping("/{id}")
+    public void deleteExercise(@PathVariable Long id) {
+        exerciseService.deleteExercise(id);
+    }
 }
