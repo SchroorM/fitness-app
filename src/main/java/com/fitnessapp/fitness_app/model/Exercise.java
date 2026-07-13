@@ -25,6 +25,7 @@ public class Exercise {
 	private int reps;
 	private int weight;
 
+
 // Think about effort and RIR
 	
 }
