@@ -23,5 +23,9 @@ public class ExerciseService {
 	 public Exercise getExerciseById(Long id) {
 		 return exerciseRepository.findById(id).orElseThrow();
 	 }
+	 
+	 public Exercise saveExercise(Exercise exercise) {
+		 return exerciseRepository.save(exercise);
+	 }
 
 }
