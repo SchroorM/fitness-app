@@ -30,9 +30,7 @@ public class User {
 	private String lastName;
 	private String emailaddress;
 	
-	@OneToMany
-	@JoinColumn(name = "workout_id")
-	@JsonIgnore
+	@OneToMany(mappedBy = "user")
 	private List<Workout> workouts;
 	
 
